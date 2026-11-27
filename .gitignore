@@ -1,0 +1,29 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Data, models and outputs (large files, licensed videos)
+data/
+models/
+outputs/
+
+# Video files anywhere in the project
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# Model weights
+*.pt
+*.onnx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editor and OS files
+.vscode/
+Thumbs.db
