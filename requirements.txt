@@ -1,0 +1,8 @@
+# Install PyTorch first, with GPU support. Pick your CUDA version at:
+# https://pytorch.org/get-started/locally/
+# Example (CUDA 12.6):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+opencv-python
+# Phase 2: ultralytics
+# Phase 3: supervision

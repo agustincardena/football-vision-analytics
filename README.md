@@ -4,7 +4,7 @@ Computer vision system that automatically extracts pass data from broadcast foot
 
 ## Status
 
-🚧 Work in progress — Phase 0: project setup.
+🚧 Work in progress — Phase 1: video processing with OpenCV.
 
 ## Planned pipeline
 
@@ -18,3 +18,15 @@ Computer vision system that automatically extracts pass data from broadcast foot
 ## Tech stack
 
 Python · OpenCV · Ultralytics YOLO · supervision · NumPy · pandas
+
+## Setup
+
+Requires Python 3.10+ and an NVIDIA GPU (optional but recommended).
+
+1. Create and activate a virtual environment:
+    python -m venv .venv
+    ..venv\Scripts\Activate.ps1
+
+2. Install PyTorch (see `requirements.txt` for the command).
+3. Verify the environment:
+    python src/check_env.py
